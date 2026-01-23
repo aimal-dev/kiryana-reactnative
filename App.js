@@ -4,7 +4,8 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+      <Text style={{ fontSize: 24, fontWeight: 'bold' }}>Karyana Mobile App</Text>
+      <Text style={{ marginTop: 10 }}>My First ReactNative App 3</Text>
       <StatusBar style="auto" />
     </View>
   );
